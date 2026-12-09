@@ -1,4 +1,8 @@
-# Qwen4 35B A3B Abliterated UD-IQ4_XS for Strata on Windows
+# Qwen4 35B A3B Abliterated UD-IQ4_XS Looped for Strata on Windows
+
+> **Download the kit (v1.0 ZIP):**
+> - [Download directly](https://github.com/sebast242-creator/ShaetherLm/releases/download/1.4.2/ShaetherLm_Strata_Qwen4-35B-A3B-abliterated-UD-IQ4_XS_LOOPED_Windows_Kit_v1.0.zip) (~117 MB)
+> - or via the [ShaetherLm release 1.4.2 page](https://github.com/sebast242-creator/ShaetherLm/releases/tag/1.4.2)
 
 Windows setup kit for the **SC117 Qwen4-35B-A3B abliterated UD-IQ4_XS** GGUF (tensor transplant, Apache 2.0) with **Strata CUDA 13**. It prepares the two original GGUF shards for the text-only Qwen4 engine and writes a local server profile on port **8194** (the loop kit next door uses 8185, so both can run side by side). This build runs with **MTP speculative drafting** (`--spec 2`), the expert profile, and the **Loop adapter** (`--loop-adapter Qwen4-35B-A3B-Loop.safetensors --loop-passes 3 --loop-coda universal`), so each answer is produced by three recurrent passes over the core layers.
 
