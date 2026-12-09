@@ -35,7 +35,7 @@ The local server was observed on an **RTX 5070 Ti (16 GB VRAM), 32 GB RAM and SS
 - [strata-engine/Qwen4-35B-A3B-Strata](https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata) — official Loop adapter `Qwen4-35B-A3B-Loop.safetensors`
 - [Strata 0.2.29 release](https://github.com/Niko1221/Strata/releases/tag/v0.2.29) — engine `strata-q4-lite-0.1.77-windows-x86_64-cuda-cuda13.tar.gz`, control `strata-control-0.1.78-windows-x86_64.zip`
 - [Strata Qwen4 recipe](https://github.com/Niko1221/Strata/blob/main/docs/QWEN4_35B.md)
-- [ShaetherLm](https://github.com/sebast242-creator/ShaetherLm)
+- [ShaetherLm](https://github.com/sebast242-creator/ShaetherLm/releases/tag/1.4.2) — desktop app, download 1.4.2
 
 ## SHA-256
 
