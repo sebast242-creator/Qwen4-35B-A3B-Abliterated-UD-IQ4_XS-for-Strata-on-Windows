@@ -6,7 +6,9 @@
 
 Run SC117’s abliterated Qwen4 locally with the Strata Loop adapter and MTP speculative drafting. Connect ShaetherLm or another compatible client to your local server.
 
-**[Download kit v1.0 · ZIP ↓](https://github.com/sebast242-creator/ShaetherLm/releases/download/v1.4.3/ShaetherLm_Strata_Qwen4-35B-A3B-abliterated-UD-IQ4_XS_LOOPED_Windows_Kit_v1.0.zip)** · [Kit SHA-256](https://github.com/sebast242-creator/ShaetherLm/releases/download/v1.4.3/ShaetherLm_Strata_Qwen4-35B-A3B-abliterated-UD-IQ4_XS_LOOPED_Windows_Kit_v1.0.zip.sha) · [Release & all downloads](https://github.com/sebast242-creator/ShaetherLm/releases/latest)
+**[Download kit v1.0 · ZIP ↓](https://github.com/sebast242-creator/ShaetherLm/releases/download/v1.4.3/ShaetherLm_Strata_Qwen4-35B-A3B-abliterated-UD-IQ4_XS_LOOPED_Windows_Kit_v1.0.zip)** · [Kit SHA-256](https://github.com/sebast242-creator/ShaetherLm/releases/download/v1.4.3/ShaetherLm_Strata_Qwen4-35B-A3B-abliterated-UD-IQ4_XS_LOOPED_Windows_Kit_v1.0.zip.sha)
+
+**[Discover ShaetherLm for Windows ↗](https://github.com/sebast242-creator/ShaetherLm)** · [Download the ShaetherLm app](https://github.com/sebast242-creator/ShaetherLm/releases/tag/v1.4.3)
 
 </div>
 
