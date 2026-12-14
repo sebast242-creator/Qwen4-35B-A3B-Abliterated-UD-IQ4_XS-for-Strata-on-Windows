@@ -2,7 +2,7 @@
 
 # Qwen4 35B · Abliterated IQ4_XS Loop
 
-**Windows kit · SC117 weights · Strata 0.2.30 · Three-pass reasoning**
+**Windows kit · SC117 weights · Strata 0.2.31 · Three-pass reasoning**
 
 Run SC117’s abliterated Qwen4 locally with the Strata Loop adapter and MTP speculative drafting. Connect ShaetherLm or another compatible client to your local server.
 
@@ -58,7 +58,7 @@ To update an existing **v1.0** kit, close its server, copy `Install.ps1` from th
 
 The standard IQ4_XS Loop kit uses port **8185**; this kit uses **8194** to avoid a default port conflict. Running multiple servers still requires enough available memory.
 
-**[Get ShaetherLm 1.4.3](https://github.com/sebast242-creator/ShaetherLm/releases/latest)** · [Explore the workspace](https://huggingface.co/spaces/sebast242/ShaetherLm) · [Hugging Face model card](https://huggingface.co/sebast242/LOOPED-ABLITERATED-QWEN4-35B-SC117-IQ4-XS-STRATA)
+**[Get ShaetherLm 1.5.0](https://github.com/sebast242-creator/ShaetherLm/releases/latest)** · [Explore the workspace](https://huggingface.co/spaces/sebast242/ShaetherLm) · [Hugging Face model card](https://huggingface.co/sebast242/LOOPED-ABLITERATED-QWEN4-35B-SC117-IQ4-XS-STRATA)
 
 ## Current reference configuration
 
@@ -90,7 +90,7 @@ The standard IQ4_XS Loop kit uses port **8185**; this kit uses **8194** to avoid
 - [SC117 abliterated UD-GGUF](https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF/tree/a12118c9f9bdc8eb20f02122acd881a3762b2abe) — pinned revision **`a12118c9f9bdc8eb20f02122acd881a3762b2abe`**.
 - [Unsloth Qwen4 GGUF](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF) — upstream quantization and unchanged second shard.
 - [Strata Qwen4 adapter](https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata) — **`Qwen4-35B-A3B-Loop.safetensors`**.
-- [Strata 0.2.30 release](https://github.com/Niko1221/Strata/releases/tag/v0.2.30) — CUDA 13 engine **`strata-q4-lite-0.1.79-windows-x86_64-cuda-cuda13.tar.gz`** and Control **`strata-control-0.1.79-windows-x86_64.zip`**.
+- [Strata 0.2.31 release](https://github.com/Niko1221/Strata/releases/tag/v0.2.31) — CUDA 13 engine **`strata-q4-lite-0.1.79-windows-x86_64-cuda-cuda13.tar.gz`** and Control **`strata-control-0.1.79-windows-x86_64.zip`**.
 - [Strata Qwen4 recipe](https://github.com/Niko1221/Strata/blob/main/docs/QWEN4_35B.md) — preparation and engine details.
 
 </details>
