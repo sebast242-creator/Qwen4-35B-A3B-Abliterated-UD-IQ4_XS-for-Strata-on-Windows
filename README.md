@@ -6,9 +6,9 @@
 
 Run SC117’s abliterated Qwen4 locally with the Strata Loop adapter and MTP speculative drafting. Connect ShaetherLm or another compatible client to your local server.
 
-**[Download kit v1.0 ↗](https://github.com/sebast242-creator/ShaetherLm/releases/tag/v1.4.3)** · [Kit SHA-256](https://github.com/sebast242-creator/ShaetherLm/releases/download/v1.4.3/ShaetherLm_Strata_Qwen4-35B-A3B-abliterated-UD-IQ4_XS_LOOPED_Windows_Kit_v1.0.zip.sha)
+**[Download kit v1.0 ↗](https://github.com/sebast242-creator/ShaetherLm/releases/tag/v1.5.0)** · [Kit SHA-256](https://github.com/sebast242-creator/ShaetherLm/releases/download/v1.5.0/ShaetherLm_Strata_Qwen4-35B-A3B-abliterated-UD-IQ4_XS_LOOPED_Windows_Kit_v1.0.zip.sha)
 
-**[Discover ShaetherLm for Windows ↗](https://github.com/sebast242-creator/ShaetherLm)** · [Download the ShaetherLm app](https://github.com/sebast242-creator/ShaetherLm/releases/tag/v1.4.3)
+**[Discover ShaetherLm for Windows ↗](https://github.com/sebast242-creator/ShaetherLm)** · [Download the ShaetherLm app](https://github.com/sebast242-creator/ShaetherLm/releases/tag/v1.5.0)
 
 </div>
 
@@ -21,7 +21,7 @@ Run SC117’s abliterated Qwen4 locally with the Strata Loop adapter and MTP spe
 | **Model** | SC117’s **Qwen4-35B-A3B abliterated UD-IQ4_XS**, using its P3 tensor transplant. |
 | **Loop adapter** | **3 recurrent passes** with reasoning enabled; requests with reasoning disabled use the standard single pass. |
 | **MTP drafting** | Enabled with **`--spec 2`**, using the updated MTP weights included in the pinned model revision. |
-| **Runtime** | **Strata 0.2.30** · CUDA 13 engine **0.1.79** · Control **0.1.79** · expert profile. |
+| **Runtime** | **Strata 0.2.31** · CUDA 13 engine **0.1.79** · Control **0.1.79** · expert profile. |
 | **Serving mode** | Local, **text-only** Qwen4 engine path. |
 
 SC117 supplies the modified weights; Strata supplies the Loop adapter and inference engine. The kit prepares the original GGUF shards and creates a connection profile. The model weights are under **Apache 2.0**; the optional ShaetherLm app has its own freeware license.
