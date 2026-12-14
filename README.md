@@ -1,54 +1,35 @@
-<div align="center">
+# Qwen4 35B · Abliterated IQ4_XS Loop for Windows
 
-# Qwen4 35B · Abliterated IQ4_XS Loop
+**Kit v1.0 · Strata 0.2.31 · CUDA 13 · SC117 weights**
 
-**Windows kit · SC117 weights · Strata 0.2.31 · Three-pass reasoning**
+Run Qwen4-35B-A3B locally on Windows. The kit prepares the model and starts a text-only server. Use [ShaetherLm](https://github.com/sebast242-creator/ShaetherLm) to chat, work on files with an agent and resume saved sessions, or connect another compatible client.
 
-Run SC117’s abliterated Qwen4 locally with the Strata Loop adapter and MTP speculative drafting. Connect ShaetherLm or another compatible client to your local server.
+**[Download kit v1.0 on the ShaetherLm release →](https://github.com/sebast242-creator/ShaetherLm/releases/tag/1.5.0)** · [Verify the ZIP (SHA-256)](https://github.com/sebast242-creator/ShaetherLm/releases/download/1.5.0/ShaetherLm_Strata_Qwen4-35B-A3B-abliterated-UD-IQ4_XS_LOOPED_Windows_Kit_v1.0.zip.sha) · [Preview the workspace](https://huggingface.co/spaces/sebast242/ShaetherLm)
 
-**[Download kit v1.0 ↗](https://github.com/sebast242-creator/ShaetherLm/releases/tag/v1.5.0)** · [Kit SHA-256](https://github.com/sebast242-creator/ShaetherLm/releases/download/v1.5.0/ShaetherLm_Strata_Qwen4-35B-A3B-abliterated-UD-IQ4_XS_LOOPED_Windows_Kit_v1.0.zip.sha)
+On the release page, find **Qwen4 35B** and choose **Windows ZIP** in the **Abliterated · IQ4_XS Loop** row. Download **ShaetherLm.1.5.0.exe** separately if you want to use the app.
 
-**[Discover ShaetherLm for Windows ↗](https://github.com/sebast242-creator/ShaetherLm)** · [Download the ShaetherLm app](https://github.com/sebast242-creator/ShaetherLm/releases/tag/v1.5.0)
+## Before you download
 
-</div>
-
-> **Quick start:** download the kit, extract it to an SSD and run `INSTALL.cmd`. The ZIP is about **117 MB**; installation downloads the model weights and required runtime separately.
-
-## What’s in this setup
-
-| Component | Configuration |
+| What you need | Details |
 | --- | --- |
-| **Model** | SC117’s **Qwen4-35B-A3B abliterated UD-IQ4_XS**, using its P3 tensor transplant. |
-| **Loop adapter** | **3 recurrent passes** with reasoning enabled; requests with reasoning disabled use the standard single pass. |
-| **MTP drafting** | Enabled with **`--spec 2`**, using the updated MTP weights included in the pinned model revision. |
-| **Runtime** | **Strata 0.2.31** · CUDA 13 engine **0.1.79** · Control **0.1.79** · expert profile. |
-| **Serving mode** | Local, **text-only** Qwen4 engine path. |
+| Windows PC | 64-bit Windows and an NVIDIA GPU with a CUDA 13-compatible driver |
+| SSD | Allow about **65 GB free** for a fresh installation |
+| Download size | The **117 MB ZIP** includes the Loop adapter. The installer downloads **32 GB of model weights** plus the runtime. |
+| Reference hardware | RTX 5070 Ti with 16 GB VRAM, 32 GB RAM and an SSD |
 
-SC117 supplies the modified weights; Strata supplies the Loop adapter and inference engine. The kit prepares the original GGUF shards and creates a connection profile. The model weights are under **Apache 2.0**; the optional ShaetherLm app has its own freeware license.
+The Loop adapter runs **three passes** when reasoning is enabled and **one pass** when it is off. SC117 modified the weights to reduce refusals. See the [model card](https://huggingface.co/sebast242/LOOPED-ABLITERATED-QWEN4-35B-SC117-IQ4-XS-STRATA) for details and limitations.
 
-## Install on Windows
+## Install and start with ShaetherLm
 
-Use **64-bit Windows**, an NVIDIA GPU with a current **CUDA 13-compatible driver**, and an SSD. Allow about **65 GB of free SSD space** for a fresh installation. The two original model shards total **32.0 GB / 29.8 GiB**; the runtime and prepared files need additional space.
+1. Extract the kit into its own folder on your SSD. Run **`INSTALL.cmd`**. The installer verifies the files and generates a profile. If interrupted, run it again in the same folder.
+2. Open **Settings → Connection → Strata** in ShaetherLm. Select the kit folder and **`qwen4-aether-abliterated-iq4_xs.json`**. [View the connection settings](https://huggingface.co/spaces/sebast242/ShaetherLm/resolve/main/settings%20connection%20start%20strata.png).
+3. Click **Start Strata** and wait for **Strata ready**. Choose a Workspace folder under **Assistant**, save your settings and send a short message.
 
-1. **Extract the ZIP** into a dedicated folder on your SSD.
-2. **Run `INSTALL.cmd`.** The ZIP includes the official Loop adapter. The installer downloads the two GGUF shards, the CUDA 13 engine and the Control pack, then verifies each asset’s size and SHA-256. If interrupted, run the installer again in the same folder.
-3. **Choose one launch method:** start from ShaetherLm, or run the kit’s launcher as described below.
+**Illustrated setup, pages 18–20** · [English guide](https://github.com/sebast242-creator/ShaetherLm/blob/main/ShaetherLm_V1.5.0_Guide_EN.pdf) · [Guide français](https://github.com/sebast242-creator/ShaetherLm/blob/main/ShaetherLm_V1.5.0_Guide_FR.pdf)
 
-Already have both original GGUF shards? Open PowerShell in the extracted kit and reuse their folder:
+## Connect to a server you started yourself
 
-```powershell
-.\INSTALL.cmd -GGUFDirectory 'D:\Models\Qwen4-Abliterated-IQ4_XS'
-```
-
-Keep that folder available: Strata reads the second shard directly from it. The installer also accepts **`-AssetDirectory`** for predownloaded runtime archives and **`-Port`** to change the default port.
-
-To update an existing **v1.0** kit, close its server, copy `Install.ps1` from the updated ZIP into your existing kit folder, then run `INSTALL.cmd` there. Reuse any existing `-GGUFDirectory`, `-AssetDirectory` or `-Port` arguments. The installer reuses the weights and prepared model files.
-
-## Start and connect
-
-**From ShaetherLm:** open **Settings → Connection → Strata**, select the installed kit folder and **`qwen4-aether-abliterated-iq4_xs.json`**, then click **Start Strata**.
-
-**From the kit:** run **`START.cmd`**. Use one launch method at a time.
+Run **`START.cmd`** in the kit folder. In ShaetherLm, choose **Settings → Connection → Compatible API**. Other compatible clients can use the same values. Skip **Start Strata** when the server is already running.
 
 | Connection setting | Value |
 | --- | --- |
@@ -56,22 +37,29 @@ To update an existing **v1.0** kit, close its server, copy `Install.ps1` from th
 | Model ID | `qwen4-35b-a3b-aether-abliterated-ud-iq4_xs` |
 | Generated profile | `qwen4-aether-abliterated-iq4_xs.json` |
 
-The standard IQ4_XS Loop kit uses port **8185**; this kit uses **8194** to avoid a default port conflict. Running multiple servers still requires enough available memory.
+This kit uses **8194** by default. The standard IQ4_XS Loop kit uses **8185**. If you changed the port during setup, use the value in your generated profile.
 
-**[Get ShaetherLm 1.5.0](https://github.com/sebast242-creator/ShaetherLm/releases/latest)** · [Explore the workspace](https://huggingface.co/spaces/sebast242/ShaetherLm) · [Hugging Face model card](https://huggingface.co/sebast242/LOOPED-ABLITERATED-QWEN4-35B-SC117-IQ4-XS-STRATA)
+## Update an existing kit or reuse downloads
 
-## Current reference configuration
+To update an existing **v1.0** kit, stop the server and save a copy of any custom profile settings, copy `Install.ps1` from the updated ZIP into your existing kit folder, then run `INSTALL.cmd` there. Reuse any existing `-GGUFDirectory`, `-AssetDirectory` or `-Port` arguments. The installer reuses the weights and prepared model files.
 
-| Hardware / setting | Maintainer’s configuration |
-| --- | --- |
-| GPU | **RTX 5070 Ti · 16 GB VRAM** |
-| System memory & storage | **32 GB RAM · SSD** |
-| Configured context window | **133K** |
-| Reasoning / Loop | **XHIGH · 3 passes** |
-| Cache / drafting | **KV int8 · MTP enabled** |
-| Reported generation speed | **Around 60 tokens/s** in a local three-pass run |
+Already have both original GGUF shards? Open PowerShell in the extracted kit and reuse their folder with this command.
 
-**133K is the maintainer’s current context setting.** The generation figure comes from a run before the engine update. Performance with 0.1.79 remains to be measured. Startup, prompt processing and generation are different phases. Total response time depends on prompt length, cache reuse, settings and hardware.
+```powershell
+.\INSTALL.cmd -GGUFDirectory 'D:\Models\Qwen4-Abliterated-IQ4_XS'
+```
+
+Keep that folder available. Strata reads the second shard directly from it. The installer also accepts **`-AssetDirectory`** for predownloaded runtime archives and **`-Port`** to change the default port.
+
+## Context and performance
+
+The generated profile sets **119K** (121,856 tokens), an int8 KV cache and MTP speculative drafting (`--spec 2`). In ShaetherLm, open **Memory → Engine diagnostics** to check the active context and generation speed.
+
+On the reference PC, the maintainer observed **around 60 tokens/s** in a previous three-pass run with **133K** context and **XHIGH** reasoning. This was an earlier engine build. Speed varies with hardware, prompt length and cache reuse.
+
+## Runtime and verification
+
+**Strata 0.2.31** pairs **Control 0.1.80** with the Windows **CUDA 13 engine 0.1.79** published in [Strata 0.2.30](https://github.com/Niko1221/Strata/releases/tag/v0.2.30). The installer uses both releases by design.
 
 <details>
 <summary><strong>Technical details and upstream verification</strong></summary>
@@ -79,7 +67,7 @@ The standard IQ4_XS Loop kit uses port **8185**; this kit uses **8194** to avoid
 - SC117 reports **78 modified tensors and 834 unchanged tensors** in its P3 transplant audit, and a macro KLD of **0.040446** for UD-IQ4_XS against the corresponding official quantization. These upstream measurements do not establish that every capability is unchanged in the combined Loop setup.
 - The pinned model includes the **7 December 2026 MTP weight update** in shard 1. Shard 2 is unchanged from the corresponding Unsloth shard.
 - The installer uses Strata’s **`qwen4_split_gguf.py`** to split the trunk, then **`iq_pack.py --compat-bf16`** to prepare it.
-- Loop configuration: **`--loop-adapter Qwen4-35B-A3B-Loop.safetensors --loop-passes 3 --loop-coda universal`**. Requests with reasoning disabled use the single-pass path (`loop_direct_t1`).
+- Loop settings use **`--loop-adapter Qwen4-35B-A3B-Loop.safetensors --loop-passes 3 --loop-coda universal`**. Requests with reasoning disabled use the single-pass path (`loop_direct_t1`).
 
 </details>
 
@@ -90,7 +78,7 @@ The standard IQ4_XS Loop kit uses port **8185**; this kit uses **8194** to avoid
 - [SC117 abliterated UD-GGUF](https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF/tree/a12118c9f9bdc8eb20f02122acd881a3762b2abe) — pinned revision **`a12118c9f9bdc8eb20f02122acd881a3762b2abe`**.
 - [Unsloth Qwen4 GGUF](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF) — upstream quantization and unchanged second shard.
 - [Strata Qwen4 adapter](https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata) — **`Qwen4-35B-A3B-Loop.safetensors`**.
-- [Strata 0.2.31 release](https://github.com/Niko1221/Strata/releases/tag/v0.2.31) — CUDA 13 engine **`strata-q4-lite-0.1.79-windows-x86_64-cuda-cuda13.tar.gz`** and Control **`strata-control-0.1.79-windows-x86_64.zip`**.
+- [Strata 0.2.31 release](https://github.com/Niko1221/Strata/releases/tag/v0.2.31) — Control **`strata-control-0.1.80-windows-x86_64.zip`**.
 - [Strata Qwen4 recipe](https://github.com/Niko1221/Strata/blob/main/docs/QWEN4_35B.md) — preparation and engine details.
 
 </details>
@@ -100,8 +88,8 @@ The standard IQ4_XS Loop kit uses port **8185**; this kit uses **8194** to avoid
 
 ```text
 ShaetherLm_Strata_Qwen4-35B-A3B-abliterated-UD-IQ4_XS_LOOPED_Windows_Kit_v1.0.zip
-Bytes:   117037372
-SHA-256: 782fd29533d10c75ac743c329ed3baf44c749b3490ec15843b844960582dbf9e
+Bytes:   117037477
+SHA-256: 7e482aad9aba349419fa65680f9f86dec97008a55b45437dfbfe3c4b5d10ab8f
 
 UD-IQ4_XS/Qwen4-35B-A3B-abliterated-UD-IQ4_XS-00001-of-00002.gguf
 Bytes:   20516282464
@@ -119,15 +107,15 @@ strata-q4-lite-0.1.79-windows-x86_64-cuda-cuda13.tar.gz
 Bytes:   756392366
 SHA-256: b0c3e95ac45bc3dd25aa7139e426fb53cc9fbbe9b3ca7d05f73c95d927d90425
 
-strata-control-0.1.79-windows-x86_64.zip
-Bytes:   63715634
-SHA-256: 4030f65db047f78a5eb07c308122b5744243692dd8a9a1df17ef3735d90ea4a5
+strata-control-0.1.80-windows-x86_64.zip
+Bytes:   63731451
+SHA-256: 4fc1cac2b13fc1d9d7691c318e629ff433e6815c7b40ea1c6b56d4cf40681374
 ```
 
-Sources: [SC117 SHA256SUMS at the pinned revision](https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF/blob/a12118c9f9bdc8eb20f02122acd881a3762b2abe/SHA256SUMS.txt), the Strata adapter repository, the Strata v0.2.30 release assets and the ShaetherLm v1.4.3 release asset.
+See [SC117 SHA256SUMS at the pinned revision](https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF/blob/a12118c9f9bdc8eb20f02122acd881a3762b2abe/SHA256SUMS.txt), the Strata adapter repository, the Strata releases above and the ShaetherLm 1.5.0 release.
 
 </details>
 
 ---
 
-Prepared by **Sébast242**. Model weights and Loop adapter: **Apache 2.0** · Strata engine: **MIT** · Optional ShaetherLm client: **proprietary freeware**. Credit for upstream work belongs to its respective authors.
+Prepared by **Sébast242**. Model weights and Loop adapter under **Apache 2.0** · Strata engine under **MIT** · Optional ShaetherLm client under **proprietary freeware**. Credit for upstream work belongs to its respective authors.
