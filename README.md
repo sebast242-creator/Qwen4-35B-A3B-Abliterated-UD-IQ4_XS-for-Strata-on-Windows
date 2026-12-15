@@ -1,6 +1,6 @@
 # Qwen4 35B · Abliterated IQ4_XS Loop for Windows
 
-**Kit v1.0 · Strata 0.2.31 · CUDA 13 · SC117 weights**
+**Kit v1.0 · Strata 0.2.32 · CUDA 13 · SC117 weights**
 
 Run Qwen4-35B-A3B locally on Windows. The kit prepares the model and starts a text-only server. Use [ShaetherLm](https://github.com/sebast242-creator/ShaetherLm) to chat, work on files with an agent and resume saved sessions, or connect another compatible client.
 
@@ -59,7 +59,7 @@ On the reference PC, the maintainer observed **around 60 tokens/s** in a previou
 
 ## Runtime and verification
 
-**Strata 0.2.31** pairs **Control 0.1.80** with the Windows **CUDA 13 engine 0.1.79** published in [Strata 0.2.30](https://github.com/Niko1221/Strata/releases/tag/v0.2.30). The installer uses both releases by design.
+**Strata 0.2.32** pairs **Control 0.1.82** with the Windows **CUDA 13 engine 0.1.81** published in [Strata 0.2.32](https://github.com/Niko1221/Strata/releases/tag/v0.2.32). The installer uses both releases by design.
 
 <details>
 <summary><strong>Technical details and upstream verification</strong></summary>
@@ -78,7 +78,7 @@ On the reference PC, the maintainer observed **around 60 tokens/s** in a previou
 - [SC117 abliterated UD-GGUF](https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF/tree/a12118c9f9bdc8eb20f02122acd881a3762b2abe) — pinned revision **`a12118c9f9bdc8eb20f02122acd881a3762b2abe`**.
 - [Unsloth Qwen4 GGUF](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF) — upstream quantization and unchanged second shard.
 - [Strata Qwen4 adapter](https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata) — **`Qwen4-35B-A3B-Loop.safetensors`**.
-- [Strata 0.2.31 release](https://github.com/Niko1221/Strata/releases/tag/v0.2.31) — Control **`strata-control-0.1.80-windows-x86_64.zip`**.
+- [Strata 0.2.32 release](https://github.com/Niko1221/Strata/releases/tag/v0.2.32) — Control **`strata-control-0.1.80-windows-x86_64.zip`**.
 - [Strata Qwen4 recipe](https://github.com/Niko1221/Strata/blob/main/docs/QWEN4_35B.md) — preparation and engine details.
 
 </details>
