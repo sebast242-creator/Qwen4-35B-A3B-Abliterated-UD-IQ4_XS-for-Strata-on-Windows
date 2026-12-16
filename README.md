@@ -4,7 +4,7 @@
 
 Run Qwen4-35B-A3B locally on Windows. The kit prepares the model and starts a text-only server. Use [ShaetherLm](https://github.com/sebast242-creator/ShaetherLm) to chat, work on files with an agent and resume saved sessions, or connect another compatible client.
 
-**[Download the Windows kit v1.0 (ZIP) →](https://github.com/sebast242-creator/ShaetherLm/releases/download/1.5.0/ShaetherLm_Strata_Qwen4-35B-A3B-abliterated-UD-IQ4_XS_LOOPED_Windows_Kit_v1.0.zip)** · [Verify the ZIP (SHA-256)](https://github.com/sebast242-creator/ShaetherLm/releases/download/1.5.0/ShaetherLm_Strata_Qwen4-35B-A3B-abliterated-UD-IQ4_XS_LOOPED_Windows_Kit_v1.0.zip.sha) · [Preview the workspace](https://huggingface.co/spaces/sebast242/ShaetherLm)
+**[Download the Windows kit v1.0 (ZIP) →](https://github.com/sebast242-creator/ShaetherLm/releases/tag/1.5.0)** · [Verify the ZIP (SHA-256)](https://github.com/sebast242-creator/ShaetherLm/releases/download/1.5.0/ShaetherLm_Strata_Qwen4-35B-A3B-abliterated-UD-IQ4_XS_LOOPED_Windows_Kit_v1.0.zip.sha) · [Preview the workspace](https://huggingface.co/spaces/sebast242/ShaetherLm)
 
 The kit is separate from the [ShaetherLm app](https://github.com/sebast242-creator/ShaetherLm/releases/tag/1.5.0).
 
