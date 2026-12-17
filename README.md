@@ -6,7 +6,7 @@ Run Qwen4-35B-A3B locally on Windows. The kit prepares the model and starts a te
 
 **[Download the Windows kit v1.0 (ZIP) →](https://github.com/sebast242-creator/ShaetherLm/releases/tag/1.6.0)** · [Verify the ZIP (SHA-256)](https://github.com/sebast242-creator/ShaetherLm/releases/download/1.6.0/ShaetherLm_Strata_Qwen4-35B-A3B-abliterated-UD-IQ4_XS_LOOPED_Windows_Kit_v1.0.zip.sha) · [Preview the workspace](https://huggingface.co/spaces/sebast242/ShaetherLm)
 
-The kit is separate from the [ShaetherLm app](https://github.com/sebast242-creator/ShaetherLm/releases/tag/1.5.0).
+The kit is separate from the [ShaetherLm app](https://github.com/sebast242-creator/ShaetherLm/releases/tag/1.6.0).
 
 <a href="https://raw.githubusercontent.com/sebast242-creator/ShaetherLm/main/images/Qwen4%20iq4%20xs%20abliterated%20loop%20console.png"><img src="https://raw.githubusercontent.com/sebast242-creator/ShaetherLm/main/images/Qwen4%20iq4%20xs%20abliterated%20loop%20console.png" width="360" alt="Strata console running the Qwen4 35B Abliterated Loop kit"></a>
 
