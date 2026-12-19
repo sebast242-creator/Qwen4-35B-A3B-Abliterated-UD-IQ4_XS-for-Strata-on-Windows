@@ -1,4 +1,4 @@
-# Qwen4 35B · Abliterated IQ4_XS Loop for Windows
+# Qwen4 35B · Abliterated IQ4_XS Loop Loop | ShaetherLm Kit for Strata on Windows
 
 **Kit v1.0 · Strata 0.2.34 · CUDA 13 · SC117 weights**
 
