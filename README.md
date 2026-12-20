@@ -1,12 +1,12 @@
-# Qwen4 35B · Abliterated IQ4_XS Loop Loop | ShaetherLm Kit for Strata on Windows
+# Qwen4 35B · Abliterated UD-IQ4_XS Loop | ShaetherLm Kit for Strata on Windows
 
 **Kit v1.0 · Strata 0.2.34 · CUDA 13 · SC117 weights**
 
 Run Qwen4-35B-A3B locally on Windows. The kit prepares the model and starts a text-only server. Use [ShaetherLm](https://github.com/sebast242-creator/ShaetherLm) to chat, work on files with an agent and resume saved sessions, or connect another compatible client.
 
-**[Get the Windows kit v1.0 on GitHub →](https://github.com/sebast242-creator/ShaetherLm/releases/tag/1.6.1)** · [Verify the ZIP (SHA-256)](https://github.com/sebast242-creator/ShaetherLm/releases/download/1.6.1/ShaetherLm_Strata_Qwen4-35B-A3B-abliterated-UD-IQ4_XS_LOOPED_Windows_Kit_v1.0.zip.sha) · [Preview the workspace](https://huggingface.co/spaces/sebast242/ShaetherLm)
+**[Get the Windows kit v1.0 on GitHub →](https://github.com/sebast242-creator/ShaetherLm/releases/tag/1.6.2)** · [Verify the ZIP (SHA-256)](https://github.com/sebast242-creator/ShaetherLm/releases/download/1.6.2/ShaetherLm_Strata_Qwen4-35B-A3B-abliterated-UD-IQ4_XS_LOOPED_Windows_Kit_v1.0.zip.sha) · [Preview the workspace](https://huggingface.co/spaces/sebast242/ShaetherLm)
 
-On the [ShaetherLm 1.6.1 release page](https://github.com/sebast242-creator/ShaetherLm/releases/tag/1.6.1), open **Assets** and choose the ZIP with **abliterated** and **LOOPED** in its name. Download **`ShaetherLm.1.6.1.exe`** separately if you want to use the app.
+On the [ShaetherLm 1.6.2 release page](https://github.com/sebast242-creator/ShaetherLm/releases/tag/1.6.2), open **Assets** and choose the Abliterated IQ4 ZIP with **`UD-IQ4_XS_LOOPED`** in its name. Download **`ShaetherLm.1.6.2.exe`** separately if you want to use the app.
 
 <a href="https://raw.githubusercontent.com/sebast242-creator/ShaetherLm/main/images/Qwen4%20iq4%20xs%20abliterated%20loop%20console.png"><img src="https://raw.githubusercontent.com/sebast242-creator/ShaetherLm/main/images/Qwen4%20iq4%20xs%20abliterated%20loop%20console.png" width="360" alt="Strata console running the Qwen4 35B Abliterated Loop kit"></a>
 
@@ -112,7 +112,7 @@ Bytes:   63855273
 SHA-256: f3e80c9286b5d9af1a75a136d7ce0e29d2d913447e06875acd6c6c782b18e826
 ```
 
-See [SC117 SHA256SUMS at the pinned revision](https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF/blob/a12118c9f9bdc8eb20f02122acd881a3762b2abe/SHA256SUMS.txt), the Strata adapter repository, the Strata releases above and the [ShaetherLm 1.6.1 release](https://github.com/sebast242-creator/ShaetherLm/releases/tag/1.6.1).
+See [SC117 SHA256SUMS at the pinned revision](https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF/blob/a12118c9f9bdc8eb20f02122acd881a3762b2abe/SHA256SUMS.txt), the Strata adapter repository, the Strata releases above and the [ShaetherLm 1.6.2 release](https://github.com/sebast242-creator/ShaetherLm/releases/tag/1.6.2).
 
 </details>
 
