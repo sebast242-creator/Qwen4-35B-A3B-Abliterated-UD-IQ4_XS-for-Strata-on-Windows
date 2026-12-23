@@ -1,6 +1,6 @@
 # Qwen4 35B · Abliterated UD-IQ4_XS Loop | ShaetherLm Kit for Strata on Windows
 
-**Kit v1.3 · Strata 0.2.40 · CUDA 13 · SC117 weights**
+**Kit v1.3 · Strata 0.2.41 · CUDA 13 · SC117 weights**
 
 Run Qwen4-35B-A3B locally on Windows. The kit prepares the model and starts a text-only server. Use [ShaetherLm](https://github.com/sebast242-creator/ShaetherLm) to chat, work on files with an agent and resume saved sessions, or connect another compatible client.
 
