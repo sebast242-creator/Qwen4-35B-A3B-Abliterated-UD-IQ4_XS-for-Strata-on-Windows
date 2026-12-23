@@ -69,7 +69,7 @@ The generated profile sets **119K** (121,856 tokens), an int8 KV cache and a spe
 
 ## Runtime and verification
 
-The installer uses [Strata 0.2.40](https://github.com/Niko1221/Strata/releases/tag/v0.2.40) with **Control 0.1.92** and the **q4-lite CUDA 13 engine 0.1.89**.
+The installer uses [Strata 0.2.40](https://github.com/Niko1221/Strata/releases/tag/v0.2.41) with **Control 0.1.93** and the **q4-lite CUDA 13 engine 0.1.89**.
 
 **Native T1 protection:** the v1.3 installer automatically enforces `--spec 2` minimum and `STRATA_PREFILL_LAYER_MAJOR=0` for single-pass launches without the Loop adapter. T2/T3 remain unchanged. The compatible q4-lite engine remains 0.1.89; this is a local workaround, not an upstream fix.
 
@@ -90,7 +90,7 @@ The installer uses [Strata 0.2.40](https://github.com/Niko1221/Strata/releases/t
 - [SC117 abliterated UD-GGUF](https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF/tree/a12118c9f9bdc8eb20f02122acd881a3762b2abe) — pinned revision **`a12118c9f9bdc8eb20f02122acd881a3762b2abe`**.
 - [Unsloth Qwen4 GGUF](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF) — upstream quantization and unchanged second shard.
 - [Strata Qwen4 adapter](https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata) — **`Qwen4-35B-A3B-Loop.safetensors`**.
-- [Strata 0.2.40](https://github.com/Niko1221/Strata/releases/tag/v0.2.40) — Windows Control 0.1.92 archive.
+- [Strata 0.2.40](https://github.com/Niko1221/Strata/releases/tag/v0.2.41) — Windows Control 0.1.92 archive.
 - [Strata 0.2.37](https://github.com/Niko1221/Strata/releases/tag/v0.2.37) — q4-lite CUDA 13 engine 0.1.89 archive.
 - [Strata Qwen4 recipe](https://github.com/Niko1221/Strata/blob/main/docs/QWEN4_35B.md) — preparation and engine details.
 
