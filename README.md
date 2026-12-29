@@ -4,9 +4,9 @@
 
 Run Qwen4-35B-A3B locally on Windows. The kit prepares the model and starts a text-only server. Use [ShaetherLm](https://github.com/sebast242-creator/ShaetherLm) to chat, work on files with an agent and resume saved sessions, or connect another compatible client.
 
-**[Get the Windows kit v1.3 on GitHub →](https://github.com/sebast242-creator/ShaetherLm/releases/tag/1.7.0)** · [Verify the ZIP (SHA-256)](https://github.com/sebast242-creator/ShaetherLm/releases/download/1.7.0/ShaetherLm_Strata_Qwen4-35B-A3B-abliterated-UD-IQ4_XS_LOOPED_Windows_Kit_v1.3.zip.sha) · [Preview the workspace](https://huggingface.co/spaces/sebast242/ShaetherLm)
+**[Get the Windows kit v1.3 on GitHub →](https://github.com/sebast242-creator/ShaetherLm/releases/tag/1.8.0)** · [Verify the ZIP (SHA-256)](https://github.com/sebast242-creator/ShaetherLm/releases/download/1.8.0/ShaetherLm_Strata_Qwen4-35B-A3B-abliterated-UD-IQ4_XS_LOOPED_Windows_Kit_v1.3.zip.sha) · [Preview the workspace](https://huggingface.co/spaces/sebast242/ShaetherLm)
 
-On the [ShaetherLm 1.7.0 release page](https://github.com/sebast242-creator/ShaetherLm/releases/tag/1.7.0), open **Assets** and choose the Abliterated IQ4 v1.3 ZIP with **`UD-IQ4_XS_LOOPED`** in its name. Download [ShaetherLm 1.7.0 for Windows](https://github.com/sebast242-creator/ShaetherLm/releases/download/1.7.0/ShaetherLm.1.7.0.exe) separately if you want to use the app.
+On the [ShaetherLm 1.8.0 release page](https://github.com/sebast242-creator/ShaetherLm/releases/tag/1.8.0), open **Assets** and choose the Abliterated IQ4 v1.3 ZIP with **`UD-IQ4_XS_LOOPED`** in its name. Download [ShaetherLm 1.8.0 for Windows](https://github.com/sebast242-creator/ShaetherLm/releases/download/1.8.0/ShaetherLm.1.8.0.exe) separately if you want to use the app.
 
 ## Local benchmarks · IQ4_XS
 
@@ -37,7 +37,7 @@ The Loop adapter defaults to **three passes (T=3)**. Native single-pass mode (T=
 2. Open **Settings → Connection → Strata** in ShaetherLm. Select the kit folder and **`qwen4-aether-abliterated-iq4_xs.json`**. [View the connection settings](https://huggingface.co/spaces/sebast242/ShaetherLm/resolve/main/settings%20connection%20start%20strata.png).
 3. Click **Start Strata** and wait for **Strata ready**. Choose a Workspace folder under **Assistant**, save your settings and send a short message.
 
-**Illustrated guides** · [English guide](https://github.com/sebast242-creator/ShaetherLm/blob/main/ShaetherLm_V1.7.0_Guide_EN.pdf) · [Guide français](https://github.com/sebast242-creator/ShaetherLm/blob/main/ShaetherLm_V1.7.0_Guide_FR.pdf)
+**Illustrated guides** · [English guide](https://github.com/sebast242-creator/ShaetherLm/blob/main/ShaetherLm_V1.8.0_Guide_EN.pdf) · [Guide français](https://github.com/sebast242-creator/ShaetherLm/blob/main/ShaetherLm_V1.8.0_Guide_FR.pdf)
 
 ## Connect to a server you started yourself
 
@@ -125,7 +125,7 @@ Bytes:   65528637
 SHA-256: 2563b53eba1749e26c483614ba6e139c57328044668b54806899ec9eb6886bcd
 ```
 
-See [SC117 SHA256SUMS at the pinned revision](https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF/blob/a12118c9f9bdc8eb20f02122acd881a3762b2abe/SHA256SUMS.txt), the Strata adapter repository, the Strata releases above and the [ShaetherLm 1.7.0 release](https://github.com/sebast242-creator/ShaetherLm/releases/tag/1.7.0).
+See [SC117 SHA256SUMS at the pinned revision](https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF/blob/a12118c9f9bdc8eb20f02122acd881a3762b2abe/SHA256SUMS.txt), the Strata adapter repository, the Strata releases above and the [ShaetherLm 1.8.0 release](https://github.com/sebast242-creator/ShaetherLm/releases/tag/1.8.0).
 
 </details>
 
