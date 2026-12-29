@@ -1,6 +1,6 @@
 # Qwen4 35B · Abliterated UD-IQ4_XS Loop | ShaetherLm Kit for Strata on Windows
 
-**Kit v1.3 · Strata 0.2.42 · CUDA 13 · SC117 weights**
+**Kit v1.3 · Strata 0.2.45 · CUDA 13 · SC117 weights**
 
 Run Qwen4-35B-A3B locally on Windows. The kit prepares the model and starts a text-only server. Use [ShaetherLm](https://github.com/sebast242-creator/ShaetherLm) to chat, work on files with an agent and resume saved sessions, or connect another compatible client.
 
@@ -69,9 +69,9 @@ The generated profile sets **119K** (121,856 tokens), an int8 KV cache and a spe
 
 ## Runtime and verification
 
-The installer uses [Strata 0.2.42](https://github.com/Niko1221/Strata/releases/tag/v0.2.42) with **Control 0.1.94** and the **q4-lite CUDA 13 engine 0.1.94**.
+The installer uses [Strata 0.2.45](https://github.com/Niko1221/Strata/releases/tag/v0.2.45) with **Control 0.1.97** and the **q4-lite CUDA 13 engine 0.1.97**.
 
-**Native T1 protection:** the v1.3 installer enforces `--spec 2` minimum for single-pass launches without the Loop adapter. Layer-major prefill is automatic; it was validated locally with q4-lite 0.1.93 on an 81,078-token prompt. Loop ×2 uses automatic prompt prefill; full IQ4 GPU validation with 0.1.94 is pending. T3 remains unchanged.
+**Native T1 protection:** the v1.3 installer enforces `--spec 2` minimum for single-pass launches without the Loop adapter. T1 and T2 use automatic prompt prefill; layer-major prefill remains automatic. On q4-lite 0.1.97, local GPU checks at the starter context of 121,856 tokens verified correct responses in ×1 and ×3 modes. T3 remains unchanged.
 
 <details>
 <summary><strong>Technical details and upstream verification</strong></summary>
@@ -90,8 +90,8 @@ The installer uses [Strata 0.2.42](https://github.com/Niko1221/Strata/releases/t
 - [SC117 abliterated UD-GGUF](https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF/tree/a12118c9f9bdc8eb20f02122acd881a3762b2abe) — pinned revision **`a12118c9f9bdc8eb20f02122acd881a3762b2abe`**.
 - [Unsloth Qwen4 GGUF](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF) — upstream quantization and unchanged second shard.
 - [Strata Qwen4 adapter](https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata) — **`Qwen4-35B-A3B-Loop.safetensors`**.
-- [Strata 0.2.42](https://github.com/Niko1221/Strata/releases/tag/v0.2.42) — Windows Control 0.1.94 archive.
-- [Strata 0.2.42](https://github.com/Niko1221/Strata/releases/tag/v0.2.42) — q4-lite CUDA 13 engine 0.1.94 archive.
+- [Strata 0.2.45](https://github.com/Niko1221/Strata/releases/tag/v0.2.45) — Windows Control 0.1.97 archive.
+- [Strata 0.2.45](https://github.com/Niko1221/Strata/releases/tag/v0.2.45) — q4-lite CUDA 13 engine 0.1.97 archive.
 - [Strata Qwen4 recipe](https://github.com/Niko1221/Strata/blob/main/docs/QWEN4_35B.md) — preparation and engine details.
 
 </details>
@@ -101,8 +101,8 @@ The installer uses [Strata 0.2.42](https://github.com/Niko1221/Strata/releases/t
 
 ```text
 ShaetherLm_Strata_Qwen4-35B-A3B-abliterated-UD-IQ4_XS_LOOPED_Windows_Kit_v1.3.zip
-Bytes:   117034693
-SHA-256: 354fb5167bd44cf86f3cd07c76dc7fd765f479543185365c5acd593c00a34d77
+Bytes:   117037273
+SHA-256: b4fa3944ba59d48930d84d98ec3d472528b424fdaef8b6a0171289588d45614e
 
 UD-IQ4_XS/Qwen4-35B-A3B-abliterated-UD-IQ4_XS-00001-of-00002.gguf
 Bytes:   20516282464
@@ -116,13 +116,13 @@ Qwen4-35B-A3B-Loop.safetensors
 Bytes:   147355424
 SHA-256: 072faae7c344eaa807fa19c0e6c2a1d87bec7503452f5403be75d05e2210b7f2
 
-strata-q4-lite-0.1.94-windows-x86_64-cuda-cuda13.tar.gz
-Bytes:   562298760
-SHA-256: 1ddfdc56695495cb02139b012265db36c18d21075e40e9cc6b4ca95b60034451
+strata-q4-lite-0.1.97-windows-x86_64-cuda-cuda13.tar.gz
+Bytes:   698015380
+SHA-256: 9f12d783314c5b22b24a09bd3399d56f12bcc6e2a28fcf00f2ff84807d131953
 
-strata-control-0.1.94-windows-x86_64.zip
-Bytes:   65528637
-SHA-256: 2563b53eba1749e26c483614ba6e139c57328044668b54806899ec9eb6886bcd
+strata-control-0.1.97-windows-x86_64.zip
+Bytes:   65731370
+SHA-256: cbe72c63490e9d36f6c5a3e7d734179c42ab1db42547609103a4875087078495
 ```
 
 See [SC117 SHA256SUMS at the pinned revision](https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF/blob/a12118c9f9bdc8eb20f02122acd881a3762b2abe/SHA256SUMS.txt), the Strata adapter repository, the Strata releases above and the [ShaetherLm 1.8.0 release](https://github.com/sebast242-creator/ShaetherLm/releases/tag/1.8.0).
