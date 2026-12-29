@@ -10,15 +10,17 @@ On the [ShaetherLm 1.8.0 release page](https://github.com/sebast242-creator/Shae
 
 ## Local benchmarks · IQ4_XS
 
-**RTX 5070 Ti (16 GB VRAM) · 32 GB RAM · Windows · Strata engine 0.1.89 · 134,144-token context window**
+**RTX 5070 Ti (16 GB VRAM) · 32 GB RAM · Windows · Strata 0.2.45 · Engine 0.1.97 · XHigh · 138,240-token context window**
 
 | Passes | Read (tok/s) | Generate (tok/s) | RAM (GiB) | Strata Console (click to enlarge) |
 | --- | ---: | ---: | ---: | --- |
-| **×1** | 935 | 150.2 | 20.8 | <a href="https://huggingface.co/sebast242/LOOPED-ABLITERATED-QWEN4-35B-SC117-IQ4-XS-STRATA/blob/main/q4%20x1.png"><img src="https://huggingface.co/sebast242/LOOPED-ABLITERATED-QWEN4-35B-SC117-IQ4-XS-STRATA/resolve/main/q4%20x1.png" alt="IQ4_XS ×1 console" width="230"></a> |
-| **×2** | 529 | 82.4 | 21.8 | <a href="https://huggingface.co/sebast242/LOOPED-ABLITERATED-QWEN4-35B-SC117-IQ4-XS-STRATA/blob/main/q4%20x2.png"><img src="https://huggingface.co/sebast242/LOOPED-ABLITERATED-QWEN4-35B-SC117-IQ4-XS-STRATA/resolve/main/q4%20x2.png" alt="IQ4_XS ×2 console" width="230"></a> |
-| **×3** | 371 | 58.1 | 22.7 | <a href="https://huggingface.co/sebast242/LOOPED-ABLITERATED-QWEN4-35B-SC117-IQ4-XS-STRATA/blob/main/q4%20x3.png"><img src="https://huggingface.co/sebast242/LOOPED-ABLITERATED-QWEN4-35B-SC117-IQ4-XS-STRATA/resolve/main/q4%20x3.png" alt="IQ4_XS ×3 console" width="230"></a> |
+| **×1** | 6,006.3 | 129.7 | 23.4 | <a href="https://raw.githubusercontent.com/sebast242-creator/ShaetherLm/efc831f056f4915bf6d13d5b8f6a9a26da0674de/benchmarks/qwen4-35b/iq4-xs-x1.png"><img src="https://raw.githubusercontent.com/sebast242-creator/ShaetherLm/efc831f056f4915bf6d13d5b8f6a9a26da0674de/benchmarks/qwen4-35b/iq4-xs-x1.png" alt="IQ4_XS ×1 console" width="230"></a> |
+| **×2** | 4,053.5 | 90.9 | 24.6 | <a href="https://raw.githubusercontent.com/sebast242-creator/ShaetherLm/efc831f056f4915bf6d13d5b8f6a9a26da0674de/benchmarks/qwen4-35b/iq4-xs-x2.png"><img src="https://raw.githubusercontent.com/sebast242-creator/ShaetherLm/efc831f056f4915bf6d13d5b8f6a9a26da0674de/benchmarks/qwen4-35b/iq4-xs-x2.png" alt="IQ4_XS ×2 console" width="230"></a> |
+| **×3** | 340.1 | 69.1 | 20.8 | <a href="https://raw.githubusercontent.com/sebast242-creator/ShaetherLm/efc831f056f4915bf6d13d5b8f6a9a26da0674de/benchmarks/qwen4-35b/iq4-xs-x3.png"><img src="https://raw.githubusercontent.com/sebast242-creator/ShaetherLm/efc831f056f4915bf6d13d5b8f6a9a26da0674de/benchmarks/qwen4-35b/iq4-xs-x3.png" alt="IQ4_XS ×3 console" width="230"></a> |
 
-**×1** offers the highest throughput in these local tests; **×3** remains the kit default. These figures are averages from completed requests, not guaranteed speeds. Prompt length, cache reuse and settings can affect performance.
+**×1** offers the highest throughput in these local tests; **×3** remains the kit default.
+
+All configurations ran the same Moltbook task with occasional web browsing. Reading excludes tokens reused from cache. Generation uses the Strata Console run average. RAM shows total system usage at capture time.
 
 ## Before you download
 
